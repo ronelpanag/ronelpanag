@@ -1,4 +1,4 @@
 - 👋 Hi, I’m ***Ronel Pantaleon***
-- 👀 I’m interested in Web Development and DevOps.
-- 🌱 I’m currently learning how to create enterprise solutions using Azure.
+- 👀 I’m interested in .NET, Angular/React, Azure and Dynamics 365 CE / Power Platform.
+- 🌱 Based in Dominican Republic.
 - 📫 How to reach me on [LinkedIn](https://do.linkedin.com/in/ronelpanag)
